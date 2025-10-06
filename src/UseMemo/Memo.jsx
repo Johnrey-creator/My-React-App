@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { createRoot } from 'react-dom/client';
+
 
 const App = () => {
   const [count, setCount] = useState(0);
@@ -42,9 +42,7 @@ const expensiveCalculation = (num) => {
   return num;
 };
 
-createRoot(document.getElementById('root')).render(
-  <App />
-);
+export default expensiveCalculation;
 
 
 

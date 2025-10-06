@@ -1,6 +1,5 @@
-
 import React, { useState } from 'react';
-import { createRoot } from 'react-dom/client';
+
 
 
 const Button = React.memo(({ onClick, text }) => {
@@ -9,7 +8,8 @@ const Button = React.memo(({ onClick, text }) => {
 });
 
 
-function WithoutCallbackExample() {
+function WithoutCallbackExample() 
+{
   const [count1, setCount1] = useState(0);
   const [count2, setCount2] = useState(0);
 
@@ -31,11 +31,9 @@ function WithoutCallbackExample() {
       <Button onClick={handleClick1} text="Button 1" />
       <Button onClick={handleClick2} text="Button 2" />
     </div>
-  );
+  )
 }
 
-createRoot(document.getElementById('root')).render(
-  <WithoutCallbackExample />
-); 
+  export default WithoutCallbackExample;
 
 

@@ -9,6 +9,8 @@ const Header = () => {
   );
 }
 
+export default Header;
+
 // import { createRoot } from 'react-dom/client';
 
 // const Header = () => {

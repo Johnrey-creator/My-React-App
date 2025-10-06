@@ -1,6 +1,5 @@
 function MyForm() {
-  const [myCar, setMyCar] = useState("Volvo");
-
+  
   const handleChange = (event) => {
     setMyCar(event.target.value)
   }
@@ -15,5 +14,7 @@ function MyForm() {
     </form>
   )
 }
+
+export default MyForm;
 
 

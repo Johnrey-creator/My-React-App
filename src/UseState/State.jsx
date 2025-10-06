@@ -4,6 +4,7 @@ function FavoriteColor() {
   const [color, setColor] = useState("red");
 }
 
+export default FavoriteColor;
 // import { useState } from 'react';
 // import { createRoot } from 'react-dom/client';
 

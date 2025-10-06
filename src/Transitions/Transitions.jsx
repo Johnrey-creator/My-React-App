@@ -27,6 +27,8 @@ function SearchBar() {
   );
 }
 
+export default SearchBar;
+
 // import { useState, useTransition } from 'react';
 
 // function SearchResults({ query }) {

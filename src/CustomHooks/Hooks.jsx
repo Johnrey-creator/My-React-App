@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { createRoot } from 'react-dom/client';
 
 const Home = () => {
   const [data, setData] = useState(null);
@@ -19,6 +18,8 @@ const Home = () => {
     </>
   );
 };
+
+export default Home;
 
 // createRoot(document.getElementById('root')).render(
 //   <Home />

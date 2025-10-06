@@ -1,5 +1,4 @@
 import { useReducer } from 'react';
-import { createRoot } from 'react-dom/client';
 
 const initialScore = [
   {
@@ -29,34 +28,37 @@ const reducer = (state, action) => {
   }
 };
 
-function Score() {
-  const [score, dispatch] = useReducer(reducer, initialScore);
 
-  const handleIncrease = (player) => {
-    dispatch({ type: "INCREASE", id: player.id });
-  };
+export default initialScore;
 
-  return (
-    <>
-      {score.map((player) => (
-        <div key={player.id}>
-          <label>
-            <input
-              type="button"
-              onClick={() => handleIncrease(player)}
-              value={player.name}
-            />
-            {player.score}
-          </label>
-        </div>
-      ))}
-    </>
-  );
-}
+// function Score() {
+//   const [score, dispatch] = useReducer(reducer, initialScore);
 
-createRoot(document.getElementById('root')).render(
-  <Score />
-);
+//   const handleIncrease = (player) => {
+//     dispatch({ type: "INCREASE", id: player.id });
+//   };
+
+//   return (
+//     <>
+//       {score.map((player) => (
+//         <div key={player.id}>
+//           <label>
+//             <input
+//               type="button"
+//               onClick={() => handleIncrease(player)}
+//               value={player.name}
+//             />
+//             {player.score}
+//           </label>
+//         </div>
+//       ))}
+//     </>
+//   );
+// }
+
+// createRoot(document.getElementById('root')).render(
+//   <Score />
+// );
 
 
 

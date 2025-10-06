@@ -13,6 +13,7 @@ function Timer() {
   return <h1>I've rendered {count} times!</h1>;
 }
 
+export default Timer;
 // createRoot(document.getElementById('root')).render(
 //   <Timer />
 // );

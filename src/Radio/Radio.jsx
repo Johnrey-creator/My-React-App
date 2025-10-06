@@ -48,6 +48,4 @@ function MyForm() {
   );
 }
 
-createRoot(document.getElementById('root')).render(
-  <MyForm />
-);
+export default MyForm;

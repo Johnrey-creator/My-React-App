@@ -8,6 +8,8 @@ function Football() {
   );
 }
 
+export default Football;
+
 // createRoot(document.getElementById('root')).render(
 //   <Football />
 // );

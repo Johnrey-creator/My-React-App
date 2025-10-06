@@ -11,6 +11,9 @@ function Car() {
   );
 }
 
+ export default Car;
+
+
 // function Car() {
 //   const myfunc = () => {
 //     alert('Hello World');

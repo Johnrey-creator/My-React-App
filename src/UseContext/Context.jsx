@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { createRoot } from 'react-dom/client';
 
 function Component1() {
   const [user, setUser] = useState("Linus");
@@ -12,61 +11,61 @@ function Component1() {
   );
 }
 
-function Component2({ user }) {
-  return (
-    <>
-      <h1>Component 2</h1>
-      <Component3 user={user} />
-    </>
-  );
-}
+export default Component1;
 
-function Component3({ user }) {
-  return (
-    <>
-      <h1>Component 3</h1>
-      <h2>{`Hello ${user} again!`}</h2>
-    </>
-  );
-}
+// function Component2({ user }) {
+//   return (
+//     <>
+//       <h1>Component 2</h1>
+//       <Component3 user={user} />
+//     </>
+//   );
+// }
 
-createRoot(document.getElementById('root')).render(
-  <Component1 />
-);
+// function Component3({ user }) {
+//   return (
+//     <>
+//       <h1>Component 3</h1>
+//       <h2>{`Hello ${user} again!`}</h2>
+//     </>
+//   );
+// }
 
-import { useState } from 'react';
-import { createRoot } from 'react-dom/client';
 
-function Component1() {
-  const [user, setUser] = useState("Linus");
 
-  return (
-    <>
-      <h1>{`Hello ${user}!`}</h1>
-      <Component2 user={user} />
-    </>
-  );
-}
+// import { useState } from 'react';
+// import { createRoot } from 'react-dom/client';
 
-function Component2({ user }) {
-  return (
-    <>
-      <h1>Component 2</h1>
-      <Component3 user={user} />
-    </>
-  );
-}
+// function Component1() {
+//   const [user, setUser] = useState("Linus");
 
-function Component3({ user }) {
-  return (
-    <>
-      <h1>Component 3</h1>
-      <h2>{`Hello ${user} again!`}</h2>
-    </>
-  );
-}
+//   return (
+//     <>
+//       <h1>{`Hello ${user}!`}</h1>
+//       <Component2 user={user} />
+//     </>
+//   );
+// }
 
-// createRoot(document.getElementById('root')).render(
-//   <Component1 />
-// );
+// function Component2({ user }) {
+//   return (
+//     <>
+//       <h1>Component 2</h1>
+//       <Component3 user={user} />
+//     </>
+//   );
+// }
+
+// function Component3({ user }) {
+//   return (
+//     <>
+//       <h1>Component 3</h1>
+//       <h2>{`Hello ${user} again!`}</h2>
+//     </>
+//   );
+// }
+
+// // createRoot(document.getElementById('root')).render(
+// //   <Component1 />
+// // );
 

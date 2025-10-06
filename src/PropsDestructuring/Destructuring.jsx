@@ -4,6 +4,8 @@ function Car({color}) {
   );
 }
 
+export default Car;
+
 // createRoot(document.getElementById('root')).render(
 //   <Car brand="Ford" model="Mustang" color="red" year={1969} />
 // );
